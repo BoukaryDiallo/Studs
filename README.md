@@ -72,6 +72,10 @@ Dans un autre terminal :
 npx react-native run-android
 ```
 
+## Démonstration
+
+[Voir la vidéo de démonstration](video_demo.mp4)
+
 ## Fonctionnalités
 
 - Inscription / Connexion (authentification JWT)
